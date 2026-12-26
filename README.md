@@ -4,6 +4,8 @@
 
 *Computer Programming student at ÇOMÜ, focusing on network security, SOC and Blue Team.*
 
+Projelerim ve laboratuvarlarım: **[oxint.github.io](https://oxint.github.io)**
+
 ## Şu an üzerinde çalıştıklarım
 
 - Sanal laboratuvarımda **pfSense + Wazuh SIEM + Kali Linux** entegrasyonu: güvenlik duvarı günlüklerinin merkezi SIEM'e aktarımı ve kural bazlı engelleme testleri
@@ -25,4 +27,4 @@
 
 ## İletişim
 
-[LinkedIn](https://www.linkedin.com/in/serkan-colak-sec)
+[Proje sitem](https://oxint.github.io) | [LinkedIn](https://www.linkedin.com/in/serkan-colak-sec)
